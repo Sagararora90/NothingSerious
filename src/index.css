@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-neal-text bg-neal-white font-sans;
+  }
+}
+
+@layer utilities {
+  .animate-bounce-in {
+    animation: bounce-in 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  }
+  
+  .cursor-dot {
+    @apply w-4 h-4 rounded-full bg-black fixed pointer-events-none z-50 transform -translate-x-1/2 -translate-y-1/2 mix-blend-difference;
+  }
+  
+  .bg-300\% {
+    background-size: 300% 300%;
+  }
+
+  .animate-gradient-x {
+    animation: gradient-x 5s ease infinite;
+  }
+  
+  @keyframes gradient-x {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+}
